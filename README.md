@@ -1,115 +1,27 @@
-<div align="center">
+# 💫 About Me:
+I'm Tejas, a college student who enjoys building software across mobile, desktop and web. I'm currently developing a music streaming app with React Native and Supabase, and I've built an AI desktop assistant with Three.js. I won 2nd place at the CODEZENITH 2026 Hackathon.
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · tejasrajkumars</sub></p>
-<h1>Tejas Rajkumar.S</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
 
-<p><a href="https://github.com/tejasrajkumars">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/240501772?u=05c0f40b549f292da6543ec25cd1f6ce84abf839&amp;v=4" width="180" alt="Tejas Rajkumar.S GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tejasrajkumar.s) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://in.linkedin.com/in/tejasrajkumar0906bca?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tejasrajkumar.s@gmail.com) 
 
-<h2>What teams can evaluate quickly</h2>
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=TejasRajkumarS &theme=merko&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=TejasRajkumarS &theme=merko&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=TejasRajkumarS &theme=merko&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · HTML · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 2 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>63 contributions · 16 active days</p></td>
-</tr>
-</table>
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=TejasRajkumarS &theme=gruvbox&no-frame=false&no-bg=true&margin-w=4)
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
 
-<h2>Proof at a glance</h2>
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=TejasRajkumarS &limit=5&theme=merko&combine_all_yearly_contributions=true)
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>5</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>63</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+---
+[![](https://komarev.com/ghpvc/?username=TejasRajkumarS &icon=0&color=0)](https://visitcount.itsvg.in)
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=tejasrajkumars&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240501772%3Fu%3D05c0f40b549f292da6543ec25cd1f6ce84abf839%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=tejasrajkumars&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240501772%3Fu%3D05c0f40b549f292da6543ec25cd1f6ce84abf839%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Tejas Rajkumar.S GitHub proof metrics" />
-</picture>
-</p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=tejasrajkumars&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240501772%3Fu%3D05c0f40b549f292da6543ec25cd1f6ce84abf839%26v%3D4&repos=tejasrajkumars%2FLumina-Notebook%2Ctejasrajkumars%2FAniLust%2Ctejasrajkumars%2FWheelofCrisis%2Ctejasrajkumars%2FEmpSkills&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=tejasrajkumars&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240501772%3Fu%3D05c0f40b549f292da6543ec25cd1f6ce84abf839%26v%3D4&repos=tejasrajkumars%2FLumina-Notebook%2Ctejasrajkumars%2FAniLust%2Ctejasrajkumars%2FWheelofCrisis%2Ctejasrajkumars%2FEmpSkills&v=recruiter-projects-1&mode=dark" width="100%" alt="Tejas Rajkumar.S selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/TejasRajkumarS/Lumina-Notebook">Lumina-Notebook</a></h3>
-<p>A selected public project.</p>
-<p><sub>TypeScript · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/TejasRajkumarS/Lumina-Notebook">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/TejasRajkumarS/AniLust">AniLust</a></h3><p>streaming anime webapp</p><p><sub>TypeScript · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/TejasRajkumarS/WheelofCrisis">WheelofCrisis</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/TejasRajkumarS/EmpSkills">EmpSkills</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=tejasrajkumars&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240501772%3Fu%3D05c0f40b549f292da6543ec25cd1f6ce84abf839%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=tejasrajkumars&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240501772%3Fu%3D05c0f40b549f292da6543ec25cd1f6ce84abf839%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Tejas Rajkumar.S technology stack" />
-</picture>
-</p>
-
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>51% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>36% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>9% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=tejasrajkumars&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240501772%3Fu%3D05c0f40b549f292da6543ec25cd1f6ce84abf839%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=tejasrajkumars&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240501772%3Fu%3D05c0f40b549f292da6543ec25cd1f6ce84abf839%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Tejas Rajkumar.S contribution activity" />
-</picture>
-</p>
-
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/tejasrajkumars">GitHub</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>Tejas Rajkumar.S · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
